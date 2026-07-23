@@ -54,3 +54,15 @@
   background: var(--accent);
   box-shadow: 0 0 5px var(--accent-glow);
 }
+
+@media (max-width: 480px) {
+  .skill-card {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+  
+  .skills-grid {
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+}

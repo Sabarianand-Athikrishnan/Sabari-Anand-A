@@ -123,3 +123,45 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: 1.5rem;
+    border-radius: 16px;
+  }
+  
+  .contact-heading {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-desc {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-method {
+    padding: 1rem;
+    gap: 1rem;
+  }
+  
+  .method-icon {
+    width: 42px;
+    height: 42px;
+  }
+  
+  .method-details p {
+    font-size: 0.95rem;
+  }
+  
+  .contact-container {
+    gap: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+  }
+  
+  .footer {
+    margin-top: 2rem;
+    padding: 1.5rem 0;
+  }
+}

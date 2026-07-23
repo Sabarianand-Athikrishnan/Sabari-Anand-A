@@ -189,3 +189,26 @@ ul {
   background: rgba(79, 70, 229, 0.1);
   transform: translateY(-2px);
 }
+
+/* Mobile Responsive Utility */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .section {
+    padding: 4rem 0;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+

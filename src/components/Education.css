@@ -52,3 +52,25 @@
   font-weight: 600;
   border: 1px solid rgba(79, 70, 229, 0.2);
 }
+
+@media (max-width: 480px) {
+  .edu-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  .edu-card {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+  
+  .edu-degree {
+    font-size: 1.2rem;
+  }
+  
+  .edu-meta {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
